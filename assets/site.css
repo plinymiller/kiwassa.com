@@ -23,3 +23,10 @@ footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline;text-
 a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media (max-height:500px){main{padding-top:40vh}}
 .pm-loc{white-space:nowrap}
+
+a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
+
+footer a.pm-btuff-company .btuff-logo { opacity: 0.72; }
+footer a.pm-btuff-company:hover .btuff-logo,
+footer a.pm-btuff-company:focus-visible .btuff-logo { opacity: 1; }
